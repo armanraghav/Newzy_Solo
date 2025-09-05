@@ -1,0 +1,23 @@
+.classify-button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 14px 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #FFFFFF;
+  background-color: #333333;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  user-select: none;
+}
+
+.classify-button:hover:not(.disabled) {
+  background-color: #555555;
+}
+
+.classify-button.disabled {
+  background-color: #CCCCCC;
+  cursor: not-allowed;
+}

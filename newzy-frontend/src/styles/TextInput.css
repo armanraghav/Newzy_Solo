@@ -1,0 +1,18 @@
+.text-input {
+  width: 100%;
+  border-radius: 8px;
+  border: 1.5px solid #CCCCCC;
+  padding: 16px;
+  font-size: 16px;
+  resize: vertical;
+  color: #000000;
+  background-color: #FFFFFF;
+  box-sizing: border-box;
+  outline: none;
+  transition: border-color 0.3s;
+  font-family: inherit;
+}
+
+.text-input:focus {
+  border-color: #333333;
+}

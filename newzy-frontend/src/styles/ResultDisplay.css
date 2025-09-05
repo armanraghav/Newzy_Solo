@@ -1,0 +1,21 @@
+.result-display {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.result-text {
+  font-size: 20px;
+  font-weight: 600;
+  color: #666666;
+  margin: 0;
+}
+
+.result-category {
+  color: #000000;
+}
+
+.error-message {
+  color: #FF0000;
+  font-size: 16px;
+  margin: 0;
+}
